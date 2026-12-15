@@ -53,8 +53,8 @@ PREFIX = "tmp"
 # ADMIN_CONTACT = "xx@xx.xxx"
 # Create new address with default domain first, if set true, will use first domain from DEFAULT_DOMAINS when no domain specified
 # CREATE_ADDRESS_DEFAULT_DOMAIN_FIRST = false
-DEFAULT_DOMAINS = ["xxx.xxx1" , "xxx.xxx2"] # domain name for no role users
-DOMAINS = ["xxx.xxx1" , "xxx.xxx2"] # all domain names
+DEFAULT_DOMAINS = ["xuzai.us.ci"] # domain name for no role users
+DOMAINS = ["xuzai.us.ci"] # all domain names
 # Allow /api/new_address and /admin/new_address to accept subdomains that end with an allowed base domain
 # e.g. if DOMAINS contains "abc.com", API can accept "team.abc.com" and "dev.team.abc.com"
 # ENABLE_CREATE_ADDRESS_SUBDOMAIN_MATCH = true
@@ -71,7 +71,6 @@ DOMAINS = ["xxx.xxx1" , "xxx.xxx2"] # all domain names
 #    { domains = ["xxx.xxx1" , "xxx.xxx2"], role = "vip", prefix = "vip" },
 #    { domains = ["xxx.xxx1" , "xxx.xxx2"], role = "admin", prefix = "" },
 # ]
-JWT_SECRET = "xxx"
 BLACK_LIST = ""
 # Disable the user system and hide its frontend entries
 # DISABLE_USER_SYSTEM = true
@@ -196,8 +195,8 @@ ENABLE_AUTO_REPLY = false
 
 [[d1_databases]]
 binding = "DB"
-database_name = "xxx"
-database_id = "xxx"
+database_name = "xuzai"
+database_id = "bda4d64a-6b5f-498b-a03c-f03ff0b00ac4"
 
 # Workers AI binding (required for AI email extraction)
 # [ai]
@@ -205,8 +204,8 @@ database_id = "xxx"
 
 # kv config for send email verification code
 # [[kv_namespaces]]
-# binding = "KV"
-# id = "xxxx"
+# binding = "xuzai"
+# id = "bc5d98c8414e4f0daed737bcfda3115d"
 
 # ratelimit config for /api/new_address
 # [[unsafe.bindings]]
